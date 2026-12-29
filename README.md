@@ -4,7 +4,7 @@
 [![MATLAB](https://img.shields.io/badge/MATLAB-Simulation%20%26%20Measures-0076A8.svg)](#software-environment)
 [![NetLogo](https://img.shields.io/badge/NetLogo-Agent--Based%20Model-2E8B57.svg)](#software-environment)
 [![Python](https://img.shields.io/badge/Python-Figure%20Scripts-3776AB.svg)](#software-environment)
-[![DOI](https://img.shields.io/badge/Zenodo-DOI%20Pending-blue.svg)](https://zenodo.org/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25767916.svg)](https://doi.org/10.5281/zenodo.25767916)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Simulation code, network-measure routines, NetLogo experiment files, Python figure scripts, and ensemble result files for:
@@ -92,11 +92,10 @@ This repository provides the computational pipeline used to study how immovable 
 
 ## Archival & Data Availability
 
-The MATLAB simulation and measure code, NetLogo experiment file, Python figure scripts, and ensemble result files will be archived on **Zenodo** with a permanent DOI prior to publication. Once minted, replace the Zenodo badge at the top of this README with:
+The MATLAB simulation and measure code, NetLogo experiment file, Python figure scripts, and ensemble result files are archived on Zenodo:
 
-```markdown
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.<ZENODO-ID>.svg)](https://doi.org/10.5281/zenodo.<ZENODO-ID>)
-```
+- **DOI:** [10.5281/zenodo.25767916](https://doi.org/10.5281/zenodo.25767916)
+- **GitHub:** [joeblochberger/Schelling-Bounded-Geometries-Network-Structure](https://github.com/joeblochberger/Schelling-Bounded-Geometries-Network-Structure)
 
 ***
 
